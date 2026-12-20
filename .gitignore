@@ -13,3 +13,6 @@ Saved/
 *.VC.opendb
 *.xcworkspace
 *.xcodeproj
+
+Tools/StartupMovie/preview/
+Tools/StartupMovie/intro.wav
